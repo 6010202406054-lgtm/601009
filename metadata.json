@@ -1,0 +1,6 @@
+{
+  "name": "串間海辺のランタンカフェ | Kushima Seaside Lantern Cafe",
+  "description": "宮崎県串間市の海辺に夕方だけ現れる、10代のための幻想的なランタンカフェ。リアルタイム日没タイマー、映えメニュー、デジタル整理券テイクアウト。",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
